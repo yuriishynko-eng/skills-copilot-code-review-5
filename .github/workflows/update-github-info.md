@@ -20,7 +20,7 @@ network:
     - awesome-copilot.github.com
 engine:
    id: copilot
-   model: gpt-5-mini
+   model: gpt-6.1-sol
    copilot-sdk: true
 ---
 
